@@ -45,7 +45,7 @@ function Projects() {
         "https://github.com/bhavikamakode3003-arch/SponsorSync_App",
 
       live:
-        "https://github.com/bhavikamakode3003-arch/SponsorSync_App",
+        "https://sponsor-sync-app.vercel.app/",
     },
 
 

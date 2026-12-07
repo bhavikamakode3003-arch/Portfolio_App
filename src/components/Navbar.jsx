@@ -45,6 +45,10 @@ function Navbar() {
           <a href="#contact" onClick={handleMenuClick}>
             Contact
           </a>
+
+          <a href="#certificates" onClick={handleMenuClick}>
+            Certificates
+          </a>
         </nav>
 
         <div className="navbar-actions">
